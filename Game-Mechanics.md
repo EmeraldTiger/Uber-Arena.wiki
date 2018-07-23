@@ -55,6 +55,13 @@ electricity will attempt to connect to any players within a vicinity of 512 unit
 damage them as well, all while retaining full damage. The player wielding the arc
 lightning gun is unaffected by their own arcing bolts.
 
+Because this ability is only useful when multiple players are present, the Arc
+Lightning Gun has an alternative upgrade exclusive to the Tournament game mode, which
+inflicts standard damage but multiplies knockback 25-fold. This is enough force to
+send enemies across the other side of the room and pin them up against walls,
+though be aware that the maximum lightning gun range still applies - the other
+player will be free of your grasp if you fling them past the range limit!
+
 ## 3.1.E. Toxic Railgun
 If a player is hit by a shot from the toxic railgun, and that shot would not frag
 them had it been a standard slug, they will have their health instantly reduced to
