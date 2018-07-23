@@ -4,7 +4,8 @@ The Conservation power-up fits the player's weapon with a cutting-edge, nanite-
 based matter replicator, courtesy of the Vadrigar. When ammo is consumed by a
 person wielding Conservation, it is instantly replaced by the replicator, effectively
 giving the holder infinite ammunition - a great help under Uber Arena's more
-stringent ammo rules.
+stringent ammo rules. Even weapons that have completely run out of ammo can be selected 
+and utilized while Conservation is active.
 
 In addition to preserving ammo, the Conservation power-up also temporarily
 removes the maximum weapon limit restrictions, allowing the player to freely
